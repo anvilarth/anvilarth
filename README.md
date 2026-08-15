@@ -1,4 +1,4 @@
-<a href="https://anvilarth.github.io"><img src="https://anvilarth.github.io/img/og/og-default.jpg" alt="Andrei Filatov — Research Scientist" width="100%"></a>
+<a href="https://anvilarth.github.io"><img src="https://anvilarth.github.io/img/og/banner-2x.jpg" alt="Andrei Filatov — Research Scientist" width="100%"></a>
 
 ## Andrei Filatov
 
