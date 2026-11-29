@@ -1,4 +1,4 @@
-<a href="https://anvilarth.github.io"><picture><source media="(prefers-color-scheme: dark)" srcset="img/banner-dark.png"><img src="img/banner-light.png" alt="Andrei Filatov, Member of Technical Staff at Krea" width="100%"></picture></a>
+<a href="https://anvilarth.github.io"><img src="img/banner.jpg" alt="Andrei Filatov, Member of Technical Staff at Krea" width="100%"></a>
 
 I work on generative computer vision at [Krea](https://www.krea.ai/). Before that: [Kandinsky Labs](https://kandinskylab.ai/), [VILAB, EPFL](https://vilab.epfl.ch/) and the [Samsung AI Center](https://research.samsung.com/aicenter_moscow). I also teach a deep learning course and write long-reads about ML, GPUs and inference.
 
